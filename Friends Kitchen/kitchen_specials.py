@@ -1,7 +1,7 @@
 print("✩" * 40)
 print("       FRIEND'S KITCHEN DAILY SPECIAL")
 print("✩" * 40)
-print()
+print(
 
 
 print("TODAY'S SPECIAL: Buy 2, Get 10% off!")
